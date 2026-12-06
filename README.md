@@ -86,7 +86,8 @@ Android-приложение для управления списком инте
 
 ## Предварительный вид приложения
 
-![Preview](preview.png)
+<img width="551" height="968" alt="image" src="https://github.com/user-attachments/assets/9d84cc09-6a07-4153-9cbb-1de9472f9e84" />
+
 
 Сгенерированный макет интерфейса задания №13.
 
